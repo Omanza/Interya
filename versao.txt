@@ -1,0 +1,5 @@
+versao=2026.12.27
+tamanho=794156498
+sha256=c7d27dc8ecc9ee484fa734a265439ead7b115f0b6af17de947667cdb4f08e94a
+partes=Interya.zip.001;Interya.zip.002;Interya.zip.003;Interya.zip.004;Interya.zip.005;Interya.zip.006;Interya.zip.007;Interya.zip.008;Interya.zip.009
+novidades=Primeira versão
